@@ -1,0 +1,12 @@
+[
+  {
+    "index": 1,
+    "label": "01_Luke_DX8",
+    "character": "Luke",
+    "start_sec": 6.35,
+    "end_sec": 7.05,
+    "duration_sec": 0.7,
+    "gif": "gifs/01_Luke_DX8.gif",
+    "image": "images/01_Luke_DX8.png"
+  }
+]
